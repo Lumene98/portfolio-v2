@@ -1,34 +1,15 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Luca Meneghini
 
-## Getting Started
+Interactive light surf portfolio built with React, TypeScript, Three.js and Vite.
 
-First, run the development server:
+Run `npm ci` and `npm run dev`. The page lives at `/portfolio-v2/`. Move the pointer to steer, then click, tap or press Space for a move. The ride resumes after 2.2 seconds without input. The play button starts the scene when reduced motion is enabled.
 
-```bash
-npm run dev
-# or
-yarn dev
-```
+- `npm run build` checks types and writes the production site to `dist/`.
+- `npm run preview` serves the built site locally.
+- `npm run review` also creates a standalone `review.html` for offline viewing.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The public URL is configured for GitHub Pages at `https://lumene98.github.io/portfolio-v2/`. Keep the Vite base, HTML metadata and sitemap in sync when changing domains. The social card is `public/share.jpg`. The desktop and portrait stills keep the portfolio visible without JavaScript or WebGL.
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+## Publishing
 
-[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
-
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+The source lives on `main`. GitHub Pages serves the root of the `gh-pages` branch. To publish an update, build from a clean checkout and copy the contents of `dist/`, including `.nojekyll`, to a separate checkout of `gh-pages`. Remove obsolete generated assets, commit the build and push the branch. The offline preview stays local.

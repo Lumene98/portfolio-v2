@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#050308">
+    <title>Luca Meneghini | Fullstack engineer</title>
+    <meta name="description" content="Explore Luca Meneghini’s interactive 3D portfolio. Luca is a fullstack engineer working with TypeScript, React, Three.js, Node.js and Python.">
+    <link rel="canonical" href="https://lumene98.github.io/portfolio-v2/">
+    <link rel="icon" href="/sun.svg" type="image/svg+xml">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Luca Meneghini | Fullstack engineer">
+    <meta property="og:description" content="Ride the light waves in Luca Meneghini’s interactive Three.js portfolio.">
+    <meta property="og:url" content="https://lumene98.github.io/portfolio-v2/">
+    <meta property="og:image" content="https://lumene98.github.io/portfolio-v2/share.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="A plush surfer rides neon waves beneath a striped sunset and technology logos.">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://lumene98.github.io/portfolio-v2/",
+        "name": "Luca Meneghini | Fullstack engineer",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Luca Meneghini",
+          "jobTitle": "Fullstack engineer",
+          "url": "https://lumene98.github.io/portfolio-v2/",
+          "sameAs": ["https://github.com/Lumene98"],
+          "knowsAbout": ["React", "TypeScript", "Docker", "Python", "Next.js", "Node.js", "Three.js", "AWS",
+            "GraphQL", "XState", "MQTT", "Linux", "Jest", "Storybook", "Spring", "Solidity"]
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/src/styles.css">
+  </head>
+  <body>
+    <main>
+      <picture>
+        <source media="(max-aspect-ratio: 4/5)" srcset="/portrait.jpg">
+        <img id="poster" src="/surf.jpg" width="1440" height="900" fetchpriority="high" alt="A plush surfer rides waves of light at sunset. The animation cycles through React, TypeScript, Docker, Python, Next.js, Node.js, Three.js, AWS, GraphQL, XState, MQTT, Linux, Jest, Storybook, Spring and Solidity logos.">
+      </picture>
+      <div id="scene" aria-hidden="true"></div>
+      <header>
+        <div>
+          <h1>Luca Meneghini</h1>
+          <p>Fullstack engineer</p>
+        </div>
+        <div class="actions">
+          <button id="motion" type="button" hidden aria-label="Pause animation" aria-describedby="controls">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"/>
+              <path class="play" d="M6 3v18l15-9z"/>
+            </svg>
+          </button>
+          <span id="controls" hidden>Move the pointer to steer. Tap or press Space for a surf move.</span>
+          <a href="https://github.com/Lumene98" aria-label="Luca Meneghini on GitHub" target="_blank" rel="me noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </div>
+      </header>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

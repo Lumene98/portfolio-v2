@@ -32,3 +32,11 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# Vite and local previews
+/dist/
+/shots/
+/review.html
+.env
+.env.*
+!.env.example
